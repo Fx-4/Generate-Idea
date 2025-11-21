@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell:*)",
+      "Bash(go build:*)",
+      "Bash(psql:*)",
+      "Bash(go run:*)",
+      "Bash(timeout /t 5)",
+      "Bash(nul)",
+      "Bash(curl:*)",
+      "Bash(npm run dev:*)",
+      "Bash(run-comments-migration.bat)",
+      "Bash(go mod tidy:*)",
+      "Bash(cd:*)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(dir /s /b package.json go.mod 2)",
+      "Bash(dir /b)",
+      "Bash(test:*)",
+      "Bash(chmod:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git config:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
